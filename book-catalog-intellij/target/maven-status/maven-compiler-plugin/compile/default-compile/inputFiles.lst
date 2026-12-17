@@ -1,0 +1,11 @@
+/Users/ii/Downloads/Telegram Desktop/book-catalog-intellij-updated/book-catalog-intellij/src/main/java/ru/coursework/bookcatalog/BookCatalogApp.java
+/Users/ii/Downloads/Telegram Desktop/book-catalog-intellij-updated/book-catalog-intellij/src/main/java/ru/coursework/bookcatalog/Launcher.java
+/Users/ii/Downloads/Telegram Desktop/book-catalog-intellij-updated/book-catalog-intellij/src/main/java/ru/coursework/bookcatalog/model/Book.java
+/Users/ii/Downloads/Telegram Desktop/book-catalog-intellij-updated/book-catalog-intellij/src/main/java/ru/coursework/bookcatalog/model/BookStatus.java
+/Users/ii/Downloads/Telegram Desktop/book-catalog-intellij-updated/book-catalog-intellij/src/main/java/ru/coursework/bookcatalog/model/PublicationYear.java
+/Users/ii/Downloads/Telegram Desktop/book-catalog-intellij-updated/book-catalog-intellij/src/main/java/ru/coursework/bookcatalog/repository/BookRepository.java
+/Users/ii/Downloads/Telegram Desktop/book-catalog-intellij-updated/book-catalog-intellij/src/main/java/ru/coursework/bookcatalog/service/CsvService.java
+/Users/ii/Downloads/Telegram Desktop/book-catalog-intellij-updated/book-catalog-intellij/src/main/java/ru/coursework/bookcatalog/ui/BookDialog.java
+/Users/ii/Downloads/Telegram Desktop/book-catalog-intellij-updated/book-catalog-intellij/src/main/java/ru/coursework/bookcatalog/ui/StatisticsDialog.java
+/Users/ii/Downloads/Telegram Desktop/book-catalog-intellij-updated/book-catalog-intellij/src/main/java/ru/coursework/bookcatalog/ui/SuggestingTextField.java
+/Users/ii/Downloads/Telegram Desktop/book-catalog-intellij-updated/book-catalog-intellij/src/main/java/ru/coursework/bookcatalog/ui/Suggestions.java

@@ -1,0 +1,15 @@
+ru/coursework/bookcatalog/BookCatalogApp$1.class
+ru/coursework/bookcatalog/ui/BookDialog$SaveBook.class
+ru/coursework/bookcatalog/ui/SuggestingTextField$1.class
+ru/coursework/bookcatalog/BookCatalogApp.class
+ru/coursework/bookcatalog/ui/Suggestions.class
+ru/coursework/bookcatalog/model/BookStatus.class
+ru/coursework/bookcatalog/ui/StatisticsDialog.class
+ru/coursework/bookcatalog/model/PublicationYear.class
+ru/coursework/bookcatalog/ui/SuggestingTextField.class
+ru/coursework/bookcatalog/ui/BookDialog.class
+ru/coursework/bookcatalog/model/Book.class
+ru/coursework/bookcatalog/repository/BookRepository.class
+ru/coursework/bookcatalog/service/CsvService.class
+ru/coursework/bookcatalog/BookCatalogApp$2.class
+ru/coursework/bookcatalog/Launcher.class

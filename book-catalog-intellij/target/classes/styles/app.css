@@ -1,0 +1,107 @@
+.root {
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 13px;
+    -fx-text-fill: #172033;
+}
+
+.page {
+    -fx-background-color: #f5f7fb;
+}
+
+.title {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #172033;
+}
+
+.subtitle {
+    -fx-text-fill: #667085;
+    -fx-padding: 0 0 12 0;
+}
+
+.field-label {
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #475467;
+}
+
+.text-field, .combo-box, .button {
+    -fx-min-height: 38px;
+}
+
+.text-field, .combo-box {
+    -fx-background-color: white;
+    -fx-background-radius: 7px;
+    -fx-border-color: #d0d5dd;
+    -fx-border-radius: 7px;
+}
+
+.button {
+    -fx-background-color: white;
+    -fx-background-radius: 7px;
+    -fx-border-color: #d0d5dd;
+    -fx-border-radius: 7px;
+    -fx-padding: 0 16px;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #f2f4f7;
+}
+
+.primary-button {
+    -fx-background-color: #2856c6;
+    -fx-border-color: #2856c6;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.primary-button:hover {
+    -fx-background-color: #1f46a5;
+}
+
+.danger-button {
+    -fx-text-fill: #b42318;
+    -fx-border-color: #f1b7b2;
+}
+
+.table-view {
+    -fx-background-color: white;
+    -fx-background-radius: 9px;
+    -fx-border-color: #e1e5ec;
+    -fx-border-radius: 9px;
+    -fx-padding: 1px;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #e9eef9;
+    -fx-background-radius: 8px 8px 0 0;
+}
+
+.table-view .column-header,
+.table-view .filler {
+    -fx-background-color: transparent;
+    -fx-size: 42px;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #344054;
+    -fx-font-weight: bold;
+    -fx-alignment: center-left;
+}
+
+.table-row-cell {
+    -fx-cell-size: 42px;
+    -fx-background-color: white;
+    -fx-border-color: transparent transparent #eef0f4 transparent;
+}
+
+.table-row-cell:filled:selected {
+    -fx-background-color: #dce7ff;
+    -fx-text-background-color: #172033;
+}
+
+.status-text, .statistics-summary {
+    -fx-text-fill: #667085;
+    -fx-font-weight: bold;
+}
